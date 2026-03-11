@@ -1,0 +1,21 @@
+{
+  "order_id": "QB-OMEGA-2026-001",
+  "allocation": {
+    "Shenzhen": 2500,
+    "Jiangsu": 2500
+  },
+  "total_units": 5000,
+  "status": "CONFIRMED",
+  "components": [
+    {
+      "name": "Cortex Bridge Module",
+      "source": "Shenzhen-Fab",
+      "delivery_date": "2026-04-01"
+    },
+    {
+      "name": "Quantum Router Kernel",
+      "source": "Jiangsu-Tech",
+      "delivery_date": "2026-04-05"
+    }
+  ]
+}
